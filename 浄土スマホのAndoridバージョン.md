@@ -1,4 +1,3 @@
-# 浄土スマホのAndoroidバージョンをここに示します
 - @hanazuki  
   - 機種: Kyocera KYL22
   - Andoroid: 4.2.2
