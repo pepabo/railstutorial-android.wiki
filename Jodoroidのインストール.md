@@ -1,2 +1,2 @@
-**[Jodoroid](https://dply.me/z4f94z)**をインストール!!  
-※ 9/4(13時)の段階での最新版
+**[Jodoroid](https://dply.me/r0ky66)**をインストール!!  
+※ 9/18(17時)の段階での最新版
